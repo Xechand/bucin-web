@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Surat Cinta untuk si manis</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Background hearts -->
+<div class="bg-hearts" id="bgHearts" aria-hidden="true"></div>
+
+<!-- Musik -->
+<audio id="bgm" loop>
+  <source src="favgirll.mp3" type="audio/mp3">
+</audio>
+
+<div class="wrap">
+
+  <!-- Page 1 -->
+  <div class="page active" id="page1">
+    <div class="card envelope-card">
+      <img 
+        id="envelope" 
+        class="envelope-gif"
+        src="Lope2.gif"
+        alt="Love Envelope GIF" 
+      />
+      <p class="open-text">Coba Deh Pencet Gambar Love</p>
+    </div>
+  </div>
+
+  <!-- Page 2 -->
+  <div class="page" id="page2">
+    <div class="card">
+      <img class="love-gif" src="Beruang1.gif" alt="love gif" />
+      <h1>Kamu sayang aku nggak??? 😘</h1>
+      <p class="lead muted">Pilih !</p>
+      <div class="buttons">
+        <button class="btn-yes" id="yesBtn">YES 💖</button>
+        <button class="btn-no" id="noBtn">NO 💔</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Page 3 -->
+  <div class="page" id="page3">
+    <div class="card note-box">
+      <h2>Baca sampe habis yaa💌</h2>
+      <p id="baperText">
+        HAI SAYANG HAPPY MANSIV 3 BULAN IYAA, ga kerasa udah sejauh ini kita ngejalanin hubungan, makasihh iyaaaa udah betahh sama akuu, selalu jadi rumah terbaik buat kita berdua, pokoknyaaa hubungan ini harus sampe rumah kita tinggal bersama sama, makasihhh udah selalu jadi yang terbaik buat akuu, semogaa hari hari kedepannya selalu baik🌸🌸, selalu bikin kamu happy, akuu cuma bilang “kamuu jangan begadang terus jaga kesehatannya makannya juga, kalo ada apa apa selalu bilang ke akuu iyaaa cantik, aku selalu nurut sama kamuu, aku selalu jagaain kamuu kok” I LOVE YOUU SAYANG💕💕🫶🏻
+
+      </p>
+      <div class="buttons">
+        <button class="btn-yes" id="openLetterBtn">Kejutan 💐</button>
+        
+      </div>
+    </div>
+  </div>
+
+  <!-- Page 4 -->
+  <div class="page" id="page4">
+    <div class="card final">
+      <h1>Makasih ya.. ❤️</h1>
+      <p>Gimana kamu suka nggak? </p>
+      <p class="muted">Lanjut ngobrol yuu di Wa 😊</p>
+      <div class="buttons">
+        <button class="btn-yes" id="waFinal">Chat </button>
+        <button class="btn-no" id="restartBtn">Back</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal bunga -->
+<div class="modal" id="modal">
+  <div class="letter">
+    <h3>Lovv u ❤️</h3>
+    <div class="flower-stage">
+      <img class="flower-gif" src="Beruang2gif.gif" />
+    </div>
+    <p>Happy Anniv Kita yg ke 3 bulan ayangg 😍</p>
+    <div class="buttons">
+      <button class="btn-yes" id="closeModal">Tutup</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
